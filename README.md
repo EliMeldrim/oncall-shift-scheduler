@@ -91,12 +91,6 @@ dotnet test
 
 ## Screenshots
 
-<!-- screenshot: month calendar with color chips and conflict badges -->
+![Calendar dark](docs/screenshots/calendar-dark.png)
 
-<!-- screenshot: conflict panel with per-person exclusion reasons -->
-
-<!-- screenshot: manual override modal with constraint warnings -->
-
-<!-- screenshot: fairness bar chart with weekend split -->
-
-<!-- screenshot: staff panel with constraints and unavailability ranges -->
+![Calendar light](docs/screenshots/calendar-light.png)
